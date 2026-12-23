@@ -2,6 +2,8 @@ import json
 import joblib
 import pandas as pd
 import gradio as gr
+import os
+
 
 model = joblib.load("obesity_rf_model.pkl")
 label_encoder = joblib.load("label_encoder.pkl")
@@ -79,4 +81,5 @@ demo = gr.Interface(
 )
 
 if __name__ == "__main__":
-    demo.launch()
+    
+    demo.launch(server_name="0.0.0.0", server_port=int(os.environ.get("PORT", 7860)))
