@@ -29,11 +29,18 @@ def predict_obesity(
     FAVC, FCVC, NCP, CAEC, SMOKE, CH2O, SCC, FAF, TUE, CALC, MTRANS
 ):
     try:
+        age_val = float(Age)
+        height_val = float(Height)
+        weight_val = float(Weight)
+        bmi_val = weight_val / (height_val ** 2) if height_val > 0 else 0.0
+
         row = {
+            "id": 0,
             "Gender": Gender,
-            "Age": float(Age),
-            "Height": float(Height),
-            "Weight": float(Weight),
+            "Age": age_val,
+            "Height": height_val,
+            "Weight": weight_val,
+            "BMI": bmi_val,
             "family_history_with_overweight": family_history_with_overweight,
             "FAVC": FAVC,
             "FCVC": float(FCVC),
