@@ -1,0 +1,55 @@
+{
+  "features": [
+    "id",
+    "Gender",
+    "Age",
+    "Height",
+    "Weight",
+    "family_history_with_overweight",
+    "FAVC",
+    "FCVC",
+    "NCP",
+    "CAEC",
+    "SMOKE",
+    "CH2O",
+    "SCC",
+    "FAF",
+    "TUE",
+    "CALC",
+    "MTRANS",
+    "BMI"
+  ],
+  "numerical_features": [
+    "Age",
+    "Height",
+    "Weight",
+    "NCP",
+    "BMI"
+  ],
+  "categorical_features": [
+    "id",
+    "Gender",
+    "family_history_with_overweight",
+    "FAVC",
+    "FCVC",
+    "CAEC",
+    "SMOKE",
+    "CH2O",
+    "SCC",
+    "FAF",
+    "TUE",
+    "CALC",
+    "MTRANS"
+  ],
+  "class_names": [
+    "insufficient_weight",
+    "normal_weight",
+    "obesity_type_i",
+    "obesity_type_ii",
+    "obesity_type_iii",
+    "overweight_level_i",
+    "overweight_level_ii"
+  ],
+  "accuracy": 0.8534278959810875,
+  "f1_macro": 0.8494351905269726
+}
